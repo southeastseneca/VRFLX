@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VRFLX Vacation Rentals | Lodging on Seneca Lake – South East Seneca</title>
+  <meta name="description" content="VRFLX is a family-run collection of five dog-friendly Finger Lakes vacation homes, including the Seneca View properties, where you can walk to Two Goats Brewing, Atwater Vineyards and Chateau LaFayette Reneau." />
+  <meta property="og:title" content="VRFLX Vacation Rentals | Lodging on Seneca Lake" />
+  <meta property="og:description" content="Five family-run, dog-friendly vacation homes with lake views, hot tubs, and wineries within walking distance on Seneca Lake." />
+  <meta property="og:image" content="https://uc.orez.io/f/715c2f616bc04d7c8e7822e0a99a73c4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Epilogue:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root{--navy:#323d41;--amber:#eeaf70;--slate:#4e6d77;--mauve:#b37565;--white:#ffffff;--cream:#f7f4f0;--ink:#1e2729;--muted:#6b7c80;--border:#dde4e6;--font-head:'Oswald',sans-serif;--font-body:'Epilogue',sans-serif;--max-width:1100px;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:var(--font-body);background:var(--cream);color:var(--ink);line-height:1.7;}
+    .ses-icon{display:inline-flex;align-items:center;justify-content:center;background:var(--amber);border-radius:50%;flex-shrink:0;}
+    .ses-icon svg{display:block;} .ses-icon-sm{width:28px;height:28px;} .ses-icon-sm svg{width:15px;height:15px;} .ses-icon-md{width:38px;height:38px;} .ses-icon-md svg{width:20px;height:20px;}
+
+    /* HERO */
+    .hero{position:relative;height:620px;background:var(--navy) center/cover no-repeat;background-image:url('https://uc.orez.io/f/715c2f616bc04d7c8e7822e0a99a73c4');background-position:center 50%;display:flex;align-items:flex-end;}
+    .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(50,61,65,0.92) 0%,rgba(50,61,65,0.2) 60%,transparent 100%);}
+    .hero-content{position:relative;z-index:1;max-width:var(--max-width);margin:0 auto;padding:0 2rem 3rem;width:100%;}
+    .category-tag{display:inline-flex;align-items:center;gap:0.5rem;background:var(--amber);color:var(--navy);font-family:var(--font-head);font-size:0.7rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;padding:0.3rem 0.85rem 0.3rem 0.5rem;border-radius:2px;margin-bottom:0.65rem;}
+    .category-tag .ses-icon{width:22px;height:22px;background:rgba(50,61,65,0.15);} .category-tag .ses-icon svg{width:12px;height:12px;}
+    .hero h1{font-family:var(--font-head);font-size:clamp(2.4rem,5.5vw,3.8rem);font-weight:700;color:var(--white);line-height:1.05;letter-spacing:0.02em;text-transform:uppercase;}
+    .hero-tagline{color:rgba(255,255,255,0.82);font-size:1.05rem;font-weight:300;font-style:italic;margin-top:0.5rem;max-width:640px;}
+    .hero-book-btn{display:inline-flex;align-items:center;gap:0.6rem;background:var(--amber);color:var(--navy);font-family:var(--font-head);font-weight:700;font-size:0.88rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.9rem 1.6rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .hero-book-btn:hover{background:#e09e58;}
+
+    /* QUICK BAR */
+    .quick-bar{background:var(--navy);border-top:3px solid var(--amber);}
+    .quick-bar-inner{max-width:var(--max-width);margin:0 auto;padding:0 2rem;display:flex;flex-wrap:wrap;}
+    .quick-item{display:flex;align-items:center;gap:0.6rem;padding:0.9rem 1.5rem 0.9rem 0;margin-right:1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.9);border-right:1px solid rgba(255,255,255,0.12);}
+    .quick-item:last-child{border-right:none;} .quick-item strong{font-weight:600;color:var(--white);}
+
+    /* BOOKING BANNER */
+    .book-banner{background:var(--slate);padding:1.25rem 2rem;}
+    .book-banner-inner{max-width:var(--max-width);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+    .book-banner-text{color:var(--white);}
+    .book-banner-text strong{font-family:var(--font-head);font-size:1rem;letter-spacing:0.04em;text-transform:uppercase;display:block;}
+    .book-banner-text span{font-size:0.85rem;color:rgba(255,255,255,0.72);}
+    .book-banner-btns{display:flex;gap:0.75rem;flex-wrap:wrap;}
+    .book-btn-primary{display:inline-flex;align-items:center;gap:0.5rem;background:var(--amber);color:var(--navy);font-family:var(--font-head);font-weight:700;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.75rem 1.25rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .book-btn-primary:hover{background:#e09e58;}
+    .book-btn-secondary{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.3);color:var(--white);font-family:var(--font-head);font-weight:600;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.75rem 1.25rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .book-btn-secondary:hover{background:rgba(255,255,255,0.2);}
+
+    /* MAIN LAYOUT */
+    .main-wrapper{max-width:var(--max-width);margin:0 auto;padding:3rem 2rem;display:grid;grid-template-columns:1fr 320px;gap:3rem;align-items:start;}
+    section{margin-bottom:2.75rem;}
+    .section-label{font-family:var(--font-head);font-size:0.68rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--slate);margin-bottom:0.35rem;display:flex;align-items:center;gap:0.4rem;}
+    .section-label::after{content:'';display:inline-block;width:24px;height:1px;background:var(--slate);opacity:0.5;}
+    .section-title{font-family:var(--font-head);font-size:1.75rem;font-weight:600;color:var(--navy);margin-bottom:0.85rem;letter-spacing:0.02em;text-transform:uppercase;border-bottom:2px solid var(--amber);padding-bottom:0.5rem;display:inline-block;}
+    p{margin-bottom:1rem;color:#3a4f54;font-size:0.95rem;}
+
+    /* FEATURED RENTAL */
+    .feature-rental{background:var(--white);border:1px solid var(--border);border-radius:8px;overflow:hidden;margin-top:1rem;box-shadow:0 1px 4px rgba(50,61,65,0.07);}
+    .feature-rental + .feature-rental{margin-top:1.5rem;}
+    .feature-img{width:100%;height:300px;object-fit:cover;display:block;background:var(--slate);}
+    .feature-body{padding:1.4rem 1.5rem 1.5rem;}
+    .feature-eyebrow{font-family:var(--font-head);font-size:0.64rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--slate);margin-bottom:0.3rem;display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;}
+    .new-badge{background:var(--amber);color:var(--navy);font-family:var(--font-head);font-size:0.6rem;font-weight:700;letter-spacing:0.1em;padding:0.15rem 0.45rem;border-radius:2px;}
+    .feature-name{font-family:var(--font-head);font-size:1.4rem;font-weight:600;color:var(--navy);text-transform:uppercase;letter-spacing:0.02em;margin-bottom:0.5rem;}
+    .feature-specs{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.85rem;}
+    .spec-chip{display:inline-flex;align-items:center;gap:0.4rem;background:var(--cream);border:1px solid var(--border);border-radius:20px;padding:0.3rem 0.7rem;font-size:0.78rem;color:#3a4f54;font-weight:500;}
+    .spec-chip .ses-icon{width:18px;height:18px;} .spec-chip .ses-icon svg{width:10px;height:10px;}
+    .feature-desc{font-size:0.9rem;color:#3a4f54;margin-bottom:1rem;}
+    .feature-btns{display:flex;gap:0.6rem;flex-wrap:wrap;}
+    .fbtn{display:inline-flex;align-items:center;gap:0.5rem;font-family:var(--font-head);font-weight:700;font-size:0.78rem;letter-spacing:0.08em;text-transform:uppercase;padding:0.65rem 1.1rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .fbtn-primary{background:var(--amber);color:var(--navy);} .fbtn-primary:hover{background:#e09e58;}
+    .fbtn-ghost{background:transparent;border:1px solid var(--border);color:var(--slate);} .fbtn-ghost:hover{background:var(--cream);}
+
+    /* MINI GALLERY */
+    .mini-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0.6rem;margin-top:1rem;}
+    .mini-gallery img{width:100%;height:155px;object-fit:cover;border-radius:6px;display:block;background:var(--slate);}
+    @media(max-width:520px){.mini-gallery{grid-template-columns:1fr 1fr;}}
+
+    /* WHY STAY CARDS */
+    .why-stay{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:0.85rem;margin-top:0.85rem;}
+    .why-card{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--amber);padding:1rem 1.1rem;border-radius:4px;text-align:center;}
+    .why-card .icon-wrap{display:flex;justify-content:center;margin-bottom:0.5rem;}
+    .why-card h4{font-family:var(--font-head);font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;color:var(--navy);margin-bottom:0.2rem;}
+    .why-card p{font-size:0.78rem;color:var(--muted);margin:0;line-height:1.5;}
+
+    /* AMENITIES */
+    .amenity-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(175px,1fr));gap:0.6rem;margin-top:0.75rem;}
+    .amenity-item{display:flex;align-items:center;gap:0.6rem;background:var(--white);border:1px solid var(--border);padding:0.55rem 0.85rem;border-radius:3px;font-size:0.83rem;color:#3a4f54;}
+    .amenity-item .ses-icon{width:22px;height:22px;flex-shrink:0;} .amenity-item .ses-icon svg{width:12px;height:12px;}
+
+    /* STORY */
+    .story-section{background:var(--navy);border-radius:8px;padding:2rem 2.25rem;margin-bottom:2.75rem;position:relative;overflow:hidden;}
+    .story-section::before{content:'\201C';position:absolute;top:0.5rem;right:1.5rem;font-size:7rem;color:rgba(238,175,112,0.1);line-height:1;font-family:Georgia,serif;pointer-events:none;}
+    .story-label{font-family:var(--font-head);font-size:0.68rem;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--amber);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.6rem;}
+    .story-title{font-family:var(--font-head);font-size:1.4rem;font-weight:600;color:var(--white);text-transform:uppercase;letter-spacing:0.03em;margin-bottom:1.1rem;}
+    .story-body{font-size:0.97rem;font-style:italic;font-weight:300;line-height:1.85;border-left:3px solid var(--amber);padding-left:1.25rem;}
+    .story-body p{color:rgba(255,255,255,0.82);margin-bottom:0.85rem;} .story-body p:last-child{margin-bottom:0;}
+    .story-attribution{margin-top:1.1rem;padding-top:0.85rem;border-top:1px solid rgba(255,255,255,0.1);font-size:0.82rem;color:var(--amber);font-weight:500;font-style:normal;display:flex;align-items:center;gap:0.6rem;}
+
+    /* TIPS */
+    .tips-list{list-style:none;margin-top:0.75rem;}
+    .tips-list li{display:flex;gap:0.75rem;margin-bottom:0.7rem;font-size:0.92rem;color:#3a4f54;align-items:flex-start;}
+
+    /* SIDEBAR */
+    .sidebar{position:sticky;top:2rem;}
+    .sidebar-card{background:var(--white);border:1px solid var(--border);border-radius:6px;overflow:hidden;margin-bottom:1.5rem;box-shadow:0 1px 4px rgba(50,61,65,0.07);}
+    .sidebar-card-header{background:var(--navy);color:var(--white);padding:0.75rem 1.15rem;font-family:var(--font-head);font-size:0.75rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;display:flex;align-items:center;gap:0.6rem;}
+    .sidebar-card-body{padding:1.15rem;}
+    .info-row{display:flex;gap:0.65rem;margin-bottom:0.9rem;font-size:0.88rem;align-items:flex-start;} .info-row:last-child{margin-bottom:0;}
+    .info-row .label{font-family:var(--font-head);font-weight:600;display:block;font-size:0.68rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:0.15rem;}
+    .info-row a{color:var(--slate);text-decoration:none;font-weight:500;}
+    .divider{border:none;border-top:1px solid var(--border);margin:1rem 0;}
+    .hours-sub-head{font-family:var(--font-head);font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin:0.85rem 0 0.4rem;display:block;}
+    .hours-table{width:100%;font-size:0.83rem;border-collapse:collapse;}
+    .hours-table tr td{padding:0.3rem 0;} .hours-table tr td:first-child{color:var(--muted);}
+    .hours-table tr td:last-child{text-align:right;font-weight:600;color:var(--navy);}
+    .book-block{display:flex;flex-direction:column;gap:0.5rem;margin-top:1rem;}
+    .book-block a{display:flex;align-items:center;justify-content:center;gap:0.6rem;font-family:var(--font-head);font-weight:700;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;padding:0.8rem 1rem;border-radius:4px;text-decoration:none;transition:background 0.2s;}
+    .book-block .btn-direct{background:var(--amber);color:var(--navy);}
+    .book-block .btn-direct:hover{background:#e09e58;}
+    .book-block .btn-call{background:var(--slate);color:var(--white);}
+    .book-block .btn-call:hover{background:#3f5a63;}
+    .social-links{display:flex;gap:0.5rem;margin-top:0.75rem;}
+    .social-links a{flex:1;text-align:center;background:var(--cream);border:1px solid var(--border);border-radius:4px;padding:0.5rem;font-family:var(--font-head);font-size:0.72rem;letter-spacing:0.08em;text-transform:uppercase;font-weight:600;color:var(--navy);text-decoration:none;display:flex;align-items:center;justify-content:center;gap:0.4rem;}
+    .social-links a:hover{background:var(--border);}
+    .map-wrap iframe{width:100%;height:185px;border:none;display:block;}
+    .map-note{padding:0.7rem 1.15rem;font-size:0.8rem;color:var(--muted);display:flex;align-items:center;gap:0.5rem;}
+    .nearby-item{display:flex;gap:0.75rem;margin-bottom:0.8rem;align-items:flex-start;} .nearby-item:last-child{margin-bottom:0;}
+    .nearby-item strong{display:block;font-size:0.88rem;color:var(--navy);font-weight:600;} .nearby-item span{font-size:0.78rem;color:var(--muted);}
+
+    /* KEEP EXPLORING */
+    .keep-exploring{background:var(--cream);padding:3rem 2rem;border-top:3px solid var(--amber);}
+    .keep-exploring-inner{max-width:var(--max-width);margin:0 auto;}
+    .keep-exploring-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem;margin-top:1.5rem;}
+    .ke-card{background:var(--white);border:1px solid var(--border);border-top:3px solid var(--amber);border-radius:6px;text-decoration:none;display:block;overflow:hidden;transition:box-shadow 0.2s;}
+    .ke-card:hover{box-shadow:0 4px 16px rgba(50,61,65,0.12);}
+    .ke-card-dark{background:var(--navy);border-color:var(--navy);}
+    .ke-card-body{padding:1.25rem 1.5rem 1.5rem;}
+    .ke-icon{font-size:1.75rem;margin-bottom:0.75rem;display:block;}
+    .ke-label{font-family:var(--font-head);font-size:0.65rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--slate);margin-bottom:0.4rem;}
+    .ke-card-dark .ke-label{color:var(--amber);}
+    .ke-title{font-family:var(--font-head);font-size:1.05rem;font-weight:600;color:var(--navy);text-transform:uppercase;margin-bottom:0.5rem;}
+    .ke-card-dark .ke-title{color:var(--white);}
+    .ke-desc{font-size:0.83rem;color:var(--muted);line-height:1.6;margin:0;}
+    .ke-card-dark .ke-desc{color:rgba(255,255,255,0.65);}
+    .ke-arrow{margin-top:1rem;font-family:var(--font-head);font-size:0.75rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--amber);}
+    .page-footer{background:#212b2e;color:rgba(255,255,255,0.45);text-align:center;font-size:0.78rem;padding:1.5rem 1rem;}
+    .page-footer strong{color:rgba(255,255,255,0.8);} .page-footer a{color:var(--amber);text-decoration:none;}
+
+    @media(max-width:768px){
+      .main-wrapper{grid-template-columns:1fr;} .sidebar{position:static;}
+      .quick-bar-inner{flex-direction:column;padding:0.75rem 2rem;}
+      .quick-item{border-right:none;border-bottom:1px solid rgba(255,255,255,0.08);padding:0.6rem 0;margin:0;}
+      .quick-item:last-child{border-bottom:none;}
+      .book-banner-inner{flex-direction:column;align-items:flex-start;}
+      .why-stay{grid-template-columns:repeat(2,1fr);}
+    }
+  </style>
+
+  <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><defs>
+    <symbol id="icon-winery" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l-1.5 7a4 4 0 0 1-5 0L8 3z"/><line x1="12" y1="14" x2="12" y2="20"/><line x1="8" y1="20" x2="16" y2="20"/></symbol>
+    <symbol id="icon-grapes" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c1.5 0 2.5 1 2.5 2"/><path d="M12 8c-1.5 0-3 1-3 2.5S10.5 13 12 13s3-1 3-2.5S13.5 8 12 8z"/><circle cx="8" cy="13" r="2.2"/><circle cx="16" cy="13" r="2.2"/><circle cx="10" cy="17" r="2.2"/><circle cx="14" cy="17" r="2.2"/></symbol>
+    <symbol id="icon-tinyhouse" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-6 8 6"/><path d="M6 10v10h12V10"/><rect x="10" y="14" width="4" height="6"/><line x1="4" y1="20" x2="20" y2="20"/></symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-5h6v5"/><line x1="3" y1="21" x2="21" y2="21"/></symbol>
+    <symbol id="icon-bed" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18V8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10"/><path d="M3 14h18"/><path d="M7 10h4"/><line x1="3" y1="18" x2="3" y2="20"/><line x1="21" y1="18" x2="21" y2="20"/></symbol>
+    <symbol id="icon-bath" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12V6a2 2 0 0 1 4 0"/><path d="M3 12h18v2a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><line x1="7" y1="19" x2="6" y2="21"/><line x1="17" y1="19" x2="18" y2="21"/><circle cx="6" cy="6" r="0.5" fill="#1e2729"/></symbol>
+    <symbol id="icon-users" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3"/><path d="M22 20v-2a4 4 0 0 0-3-3.87"/><path d="M16 4.13A4 4 0 0 1 16 11"/></symbol>
+    <symbol id="icon-deck" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="M5 20v-6h14v6"/><path d="M5 14l2-4h10l2 4"/><path d="M9 20v-6M15 20v-6"/></symbol>
+    <symbol id="icon-kitchen" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="2" y1="9" x2="22" y2="9"/><line x1="12" y1="9" x2="12" y2="21"/><circle cx="7" cy="6" r="1" fill="#1e2729"/><circle cx="17" cy="6" r="1" fill="#1e2729"/></symbol>
+    <symbol id="icon-wifi" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1" fill="#1e2729"/></symbol>
+    <symbol id="icon-coffee" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 9h2a2 2 0 0 1 0 4h-2"/><line x1="8" y1="2" x2="8" y2="5"/><line x1="12" y1="2" x2="12" y2="5"/></symbol>
+    <symbol id="icon-ac" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="22" height="9" rx="2"/><line x1="7" y1="15" x2="5" y2="20"/><line x1="12" y1="15" x2="12" y2="20"/><line x1="17" y1="15" x2="19" y2="20"/><line x1="6" y1="10" x2="18" y2="10"/></symbol>
+    <symbol id="icon-tv" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></symbol>
+    <symbol id="icon-tree" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l5 7h-3l4 6h-4l3 5H7l3-5H6l4-6H7z"/><line x1="12" y1="19" x2="12" y2="22"/></symbol>
+    <symbol id="icon-water" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 17c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 7c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="7.05" y2="7.05"/><line x1="16.95" y1="16.95" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="22" y2="12"/><line x1="4.22" y1="19.78" x2="7.05" y2="16.95"/><line x1="16.95" y1="7.05" x2="19.78" y2="4.22"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></symbol>
+    <symbol id="icon-key" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="5"/><path d="M11.5 11.5L21 21"/><path d="M17 17l2-2"/><path d="M14 14l3-3"/></symbol>
+    <symbol id="icon-leaf" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-6 5-9 16-10 1 9-2 17-9 17z"/><path d="M11 20c0-5 2-9 6-12"/></symbol>
+    <symbol id="icon-pig" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11c0-3 3-5 8-5s8 2 8 5c0 1 .5 1.5 1 2l-1.5 4a2 2 0 0 1-2 1.5H6.5a2 2 0 0 1-2-1.5L3 13c.5-.5 1-1 1-2z"/><circle cx="14" cy="12" r="2"/><circle cx="13.3" cy="12" r="0.4" fill="#1e2729"/><circle cx="14.7" cy="12" r="0.4" fill="#1e2729"/><path d="M7 9V7M10 8V6"/></symbol>
+    <symbol id="icon-hike" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M10 7l-3 5h4l-2 6 5-3"/><path d="M14 16l2 5"/><path d="M9 12l-2 7"/></symbol>
+    <symbol id="icon-restaurant" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="3" x2="8" y2="21"/><path d="M6 3v6a3 3 0 0 0 4 0V3"/><line x1="16" y1="3" x2="16" y2="21"/></symbol>
+    <symbol id="icon-brewery" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="10" width="13" height="12" rx="1"/><path d="M15 12 Q21 12 21 16 Q21 20 15 20"/><circle cx="5" cy="10" r="2.2" fill="white" stroke="#1e2729" stroke-width="1.4"/><circle cx="9" cy="9" r="2.5" fill="white" stroke="#1e2729" stroke-width="1.4"/><circle cx="13" cy="10" r="2.2" fill="white" stroke="#1e2729" stroke-width="1.4"/></symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4h14l-2 4 2 4H4"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></symbol>
+    <symbol id="icon-map" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="3,6 9,3 15,6 21,3 21,18 15,21 9,18 3,21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="#1e2729" stroke="none"/></symbol>
+    <symbol id="icon-compass" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="16.24,7.76 14.12,14.12 7.76,16.24 9.88,9.88" fill="#1e2729" stroke="none"/></symbol>
+    <symbol id="icon-pen" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></symbol>
+    <symbol id="icon-signature" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c3-2 5-5 7-9s4-6 6-3-2 8-1 10 4-2 6-4"/><line x1="3" y1="21" x2="21" y2="21"/></symbol>
+    <symbol id="icon-clipboard" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4a2 2 0 0 1 4 0"/><line x1="9" y1="10" x2="15" y2="10"/><line x1="9" y1="14" x2="13" y2="14"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="12" y1="11" x2="12" y2="16"/><circle cx="12" cy="8" r="0.8" fill="#1e2729"/></symbol>
+    <symbol id="icon-dog" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6c0-1.7 1.3-3 3-3h2l1 2h1a1 1 0 0 1 1 1v2l-2 1v2"/><path d="M16 11c0 3-2 6-5 7H8a2 2 0 0 1-2-2v-2l-1-3 2-1 1 2h2l1-1"/><path d="M8 14v4"/><path d="M12 14v4"/></symbol>
+    <symbol id="icon-hottub" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13h18v4a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z"/><path d="M8 4c-1 1.5 1 2.5 0 4M12 4c-1 1.5 1 2.5 0 4M16 4c-1 1.5 1 2.5 0 4"/></symbol>
+    <symbol id="icon-fire" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-3 2-4 2-7 1.5 1 2 2.5 2 4 1-1 1.5-3 1-8z"/><line x1="5" y1="21" x2="19" y2="21"/></symbol>
+    <symbol id="icon-walk" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="4" r="2"/><path d="M11 8l-2 6 3 2 1 5"/><path d="M11 8l3 3 3 1"/><path d="M9 14l-2 7"/></symbol>
+    <symbol id="icon-tag" viewBox="0 0 24 24" fill="none" stroke="#1e2729" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+  </defs></svg>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <div class="category-tag"><span class="ses-icon" style="width:22px;height:22px;background:rgba(50,61,65,0.18);"><svg style="width:13px;height:13px;"><use href="#icon-home"/></svg></span>Vacation Rentals · South East Seneca</div>
+      <h1>VRFLX Vacation Rentals</h1>
+      <p class="hero-tagline">Five family-run, dog-friendly Finger Lakes homes with lake views, hot tubs, and some of the only wineries on Seneca Lake you can walk to.</p>
+      <a href="https://www.vrflx.com/book" target="_blank" rel="noopener" class="hero-book-btn">
+        <span class="ses-icon" style="width:22px;height:22px;background:rgba(50,61,65,0.18);"><svg style="width:12px;height:12px;"><use href="#icon-key"/></svg></span>
+        Book Direct
+      </a>
+    </div>
+  </div>
+
+  <!-- QUICK BAR -->
+  <div class="quick-bar"><div class="quick-bar-inner">
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-pin"/></svg></span>Hector &amp; Burdett, NY</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-home"/></svg></span><strong>5</strong>&nbsp;Vacation Homes</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-walk"/></svg></span>Walk to Wineries</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-dog"/></svg></span>Every Home Dog Friendly</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-hottub"/></svg></span>Hot Tubs at Every Home</div>
+    <div class="quick-item"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-star"/></svg></span><strong>4.96★</strong>&nbsp;· 404 Reviews</div>
+  </div></div>
+
+  <!-- BOOKING BANNER -->
+  <div class="book-banner">
+    <div class="book-banner-inner">
+      <div class="book-banner-text">
+        <strong>Book Direct with the Owners</strong>
+        <span>Booking at vrflx.com is usually the lowest-cost way to stay, with no marketplace fees added</span>
+      </div>
+      <div class="book-banner-btns">
+        <a href="https://www.vrflx.com/book" target="_blank" rel="noopener" class="book-btn-primary">
+          <span class="ses-icon" style="width:20px;height:20px;background:rgba(50,61,65,0.15);"><svg style="width:11px;height:11px;"><use href="#icon-key"/></svg></span>
+          Book Direct
+        </a>
+        <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="book-btn-secondary">
+          Check Availability
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN + SIDEBAR -->
+  <div class="main-wrapper">
+    <main>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <p class="section-label">About</p>
+        <h2 class="section-title">VRFLX Vacation Rentals</h2>
+        <p>VRFLX is a family-run collection of thoughtfully designed vacation homes in the Finger Lakes, built for wine weekends, family getaways, group trips, and dog-friendly escapes. The people hosting your stay are the same people who designed the homes and take care of them, so you're dealing with the owners from your first question to checkout.</p>
+        <p>Four of the five homes sit right here on the east side of Seneca Lake. The <strong>Seneca View</strong> properties in Burdett are in what VRFLX calls the Golden Corridor: panoramic lake views with Two Goats Brewing, Atwater Vineyards, and Chateau LaFayette Reneau all within walking distance. Down the road in Hector, <strong>Seneca Lake Access</strong> sits on 2.8 private acres a short walk from the beach at Smith Memorial Park. A fifth home, <strong>Canandaigua View</strong>, overlooks Canandaigua Lake in Naples.</p>
+      </section>
+
+      <!-- FEATURED STAYS -->
+      <section id="stays">
+        <p class="section-label">The Homes</p>
+        <h2 class="section-title">Five Ways to Stay</h2>
+        <p>From a cozy bungalow for two to a 16-guest estate, every VRFLX home has a hot tub and welcomes dogs.</p>
+
+        <!-- SENECA VIEW VILLA -->
+        <div class="feature-rental">
+          <img class="feature-img" src="https://uc.orez.io/f/715c2f616bc04d7c8e7822e0a99a73c4" alt="VRFLX Seneca View Villa" loading="lazy" />
+          <div class="feature-body">
+            <div class="feature-eyebrow"><span class="new-badge">Walk to Wineries</span> Vacation Home · Burdett, NY · Seneca Lake Scenic Byway</div>
+            <div class="feature-name">Seneca View Villa</div>
+            <div class="feature-specs">
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-users"/></svg></span>Sleeps 7–12</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bed"/></svg></span>4 Bedrooms</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bath"/></svg></span>3 Baths</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-hottub"/></svg></span>Hot tub + plunge pool</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-dog"/></svg></span>Dog friendly</span>
+            </div>
+            <p class="feature-desc">Perched above Seneca Lake on the Scenic Byway, the Villa pairs panoramic lake and vineyard views with something rare out here: wineries you can actually walk to. Two Goats Brewing is about 250 feet away by a lawn route that keeps you off Route 414, Atwater Vineyards is an easy, flat few minutes past that, and Chateau LaFayette Reneau is about 0.3 miles. Come back to the hot tub, seasonal plunge pool, fire pit, and wraparound porch overlooking the lake.</p>
+            <div class="feature-btns">
+              <a href="https://www.vrflx.com/vrflx-seneca-view-villa-orp5b729c5x" target="_blank" rel="noopener" class="fbtn fbtn-primary"><span class="ses-icon" style="width:18px;height:18px;background:rgba(50,61,65,0.15);"><svg style="width:10px;height:10px;"><use href="#icon-key"/></svg></span>Book Direct</a>
+              <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="fbtn fbtn-ghost">Check Availability</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-gallery">
+          <img src="https://uc.orez.io/f/3119499e29c9437d9f0bf7045a77bb11" alt="Inside VRFLX Seneca View Villa" loading="lazy" />
+          <img src="https://uc.orez.io/f/060d6f40d5b4457a8b2ea98a86b37163" alt="Inside VRFLX Seneca View Villa" loading="lazy" />
+          <img src="https://uc.orez.io/f/35fd8a432c3544d6aeb89b77d096346e" alt="Inside VRFLX Seneca View Villa" loading="lazy" />
+        </div>
+
+        <!-- SENECA VIEW BUNGALOW -->
+        <div class="feature-rental">
+          <img class="feature-img" src="https://uc.orez.io/f/48a32e1d398746a6bd3d3b9274533baf" alt="VRFLX Seneca View Bungalow" loading="lazy" />
+          <div class="feature-body">
+            <div class="feature-eyebrow"><span class="new-badge">Couples' Getaway</span> Bungalow · Burdett, NY · Seneca Lake Scenic Byway</div>
+            <div class="feature-name">Seneca View Bungalow</div>
+            <div class="feature-specs">
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-users"/></svg></span>Sleeps 3–4</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bed"/></svg></span>1 Bedroom + loft</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bath"/></svg></span>1 Bath</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-hottub"/></svg></span>Private hot tub</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-fire"/></svg></span>Fireplace</span>
+            </div>
+            <p class="feature-desc">An architect-designed bungalow with reclaimed barn beams, a cozy fireplace, a private hot tub, and big lake and vineyard views. It's best suited for two adults, with a private queen bedroom plus a separate sleeping loft for up to 4 registered guests. Two Goats Brewing is roughly 150 feet from the door, with Atwater and Chateau LaFayette Reneau a short walk beyond.</p>
+            <div class="feature-btns">
+              <a href="https://www.vrflx.com/vrflx-seneca-view-bungalow-orp5b729c4x" target="_blank" rel="noopener" class="fbtn fbtn-primary"><span class="ses-icon" style="width:18px;height:18px;background:rgba(50,61,65,0.15);"><svg style="width:10px;height:10px;"><use href="#icon-key"/></svg></span>Book Direct</a>
+              <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="fbtn fbtn-ghost">Check Availability</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-gallery">
+          <img src="https://uc.orez.io/f/44a1625c585e4defb1e0ed3682264e78" alt="Inside VRFLX Seneca View Bungalow" loading="lazy" />
+          <img src="https://uc.orez.io/f/08bff4ca855843c9a011a490af2445e0" alt="Inside VRFLX Seneca View Bungalow" loading="lazy" />
+          <img src="https://uc.orez.io/f/1a34a27dfaa543d5bdf628643b89fe07" alt="Inside VRFLX Seneca View Bungalow" loading="lazy" />
+        </div>
+
+        <!-- SENECA VIEW ESTATE -->
+        <div class="feature-rental">
+          <img class="feature-img" src="https://uc.orez.io/f/1d05d66ca8e4483cb832b20ffc5e4fe4" alt="VRFLX Seneca View Estate" loading="lazy" />
+          <div class="feature-body">
+            <div class="feature-eyebrow"><span class="new-badge">Groups up to 16</span> Villa + Bungalow Together · Burdett, NY</div>
+            <div class="feature-name">Seneca View Estate</div>
+            <div class="feature-specs">
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-users"/></svg></span>Sleeps 10–16</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bed"/></svg></span>5 Bedrooms</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bath"/></svg></span>4 Baths</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-hottub"/></svg></span>2 hot tubs + plunge pool</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-dog"/></svg></span>Dog friendly</span>
+            </div>
+            <p class="feature-desc">Book the Villa and the Bungalow together for exclusive use of one of the most desirable stretches of the Seneca Lake Wine Trail. Room for up to 16 guests, two hot tubs, a plunge pool, a fire pit, panoramic lake views, and wineries and a brewery within walking distance. Made for family reunions, wine weekends with friends, and celebrations.</p>
+            <div class="feature-btns">
+              <a href="https://www.vrflx.com/vrflx-seneca-view-estate-orp5b729c6x" target="_blank" rel="noopener" class="fbtn fbtn-primary"><span class="ses-icon" style="width:18px;height:18px;background:rgba(50,61,65,0.15);"><svg style="width:10px;height:10px;"><use href="#icon-key"/></svg></span>Book Direct</a>
+              <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="fbtn fbtn-ghost">Check Availability</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-gallery">
+          <img src="https://uc.orez.io/f/64037109f30446f69340fa3a967e68d3" alt="Inside VRFLX Seneca View Estate" loading="lazy" />
+          <img src="https://uc.orez.io/f/42373a6f6bac429ebfc0529850b0d641" alt="Inside VRFLX Seneca View Estate" loading="lazy" />
+          <img src="https://uc.orez.io/f/3e5222f363c844fca01695e04e7fc32e" alt="Inside VRFLX Seneca View Estate" loading="lazy" />
+        </div>
+
+        <!-- SENECA LAKE ACCESS -->
+        <div class="feature-rental">
+          <img class="feature-img" src="https://uc.orez.io/f/2888f5f492374a829e37aad99e868c65" alt="VRFLX Seneca Lake Access" loading="lazy" />
+          <div class="feature-body">
+            <div class="feature-eyebrow"><span class="new-badge">Walk to the Lake</span> Vacation Home · Hector, NY · 2.8 Private Acres</div>
+            <div class="feature-name">Seneca Lake Access</div>
+            <div class="feature-specs">
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-users"/></svg></span>Sleeps 8–12</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bed"/></svg></span>3 Bedrooms</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bath"/></svg></span>3 Baths</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-hottub"/></svg></span>Hot tub + plunge pool</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-water"/></svg></span>Walk to Smith Park</span>
+            </div>
+            <p class="feature-desc">A private wooded retreat on 2.8 acres, with the driveway just a few hundred feet from the entrance to Smith Memorial Park and its Seneca Lake swimming beach. Lake days by afternoon, then back for the hot tub, seasonal plunge pool, oversized fire pit, putting green, and a 300-square-foot arcade. Minutes from Watkins Glen, wineries, and breweries.</p>
+            <div class="feature-btns">
+              <a href="https://www.vrflx.com/vrflx-seneca-lake-access-orp5b729c3x" target="_blank" rel="noopener" class="fbtn fbtn-primary"><span class="ses-icon" style="width:18px;height:18px;background:rgba(50,61,65,0.15);"><svg style="width:10px;height:10px;"><use href="#icon-key"/></svg></span>Book Direct</a>
+              <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="fbtn fbtn-ghost">Check Availability</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-gallery">
+          <img src="https://uc.orez.io/f/5d7f6ccc764d4cc0b7a18bf777eb2824" alt="Inside VRFLX Seneca Lake Access" loading="lazy" />
+          <img src="https://uc.orez.io/f/e498138f63bb4637b8701c4e749951b4" alt="Inside VRFLX Seneca Lake Access" loading="lazy" />
+          <img src="https://uc.orez.io/f/f4fdc4872c6b412984a8d37ab99f646a" alt="Inside VRFLX Seneca Lake Access" loading="lazy" />
+        </div>
+
+        <!-- CANANDAIGUA VIEW -->
+        <div class="feature-rental">
+          <img class="feature-img" src="https://uc.orez.io/f/a6de6a33962f46998df9f46e74afabba" alt="VRFLX Canandaigua View" loading="lazy" />
+          <div class="feature-body">
+            <div class="feature-eyebrow"><span class="new-badge">Canandaigua Lake</span> Vacation Home · Naples, NY · Canandaigua Lake</div>
+            <div class="feature-name">Canandaigua View</div>
+            <div class="feature-specs">
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-users"/></svg></span>Sleeps 3–6</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bed"/></svg></span>3 Bedrooms</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-bath"/></svg></span>3.5 Baths</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-hottub"/></svg></span>Pool + hot tub</span>
+              <span class="spec-chip"><span class="ses-icon"><svg><use href="#icon-dog"/></svg></span>Dog friendly</span>
+            </div>
+            <p class="feature-desc">VRFLX's one home off Seneca Lake: a peaceful retreat high above Canandaigua Lake with sweeping panoramic views. A seasonal in-ground pool, hot tub, fitness room, and entertainment spaces make it an easy place to settle in, whether you're exploring the western lakes or just here to unwind.</p>
+            <div class="feature-btns">
+              <a href="https://www.vrflx.com/vrflx-canandaigua-view-orp5b729c7x" target="_blank" rel="noopener" class="fbtn fbtn-primary"><span class="ses-icon" style="width:18px;height:18px;background:rgba(50,61,65,0.15);"><svg style="width:10px;height:10px;"><use href="#icon-key"/></svg></span>Book Direct</a>
+              <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="fbtn fbtn-ghost">Check Availability</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mini-gallery">
+          <img src="https://uc.orez.io/f/811300df9acc4bbc9afb11dfaf8b7193" alt="Inside VRFLX Canandaigua View" loading="lazy" />
+          <img src="https://uc.orez.io/f/0c3b5634f349423b8c8832bd8517d898" alt="Inside VRFLX Canandaigua View" loading="lazy" />
+          <img src="https://uc.orez.io/f/9d572fa6caf8479395cd32e8d39bc13c" alt="Inside VRFLX Canandaigua View" loading="lazy" />
+        </div>
+
+      </section>
+
+      <!-- WHY STAY -->
+      <section id="why-stay">
+        <p class="section-label">Why Stay Here</p>
+        <h2 class="section-title">What Makes It Special</h2>
+        <div class="why-stay">
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-walk"/></svg></span></div><h4>Walk to Wineries</h4><p>Two Goats, Atwater, and Chateau LaFayette Reneau on foot from Seneca View.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-water"/></svg></span></div><h4>Lake Views</h4><p>Panoramic Seneca and Canandaigua Lake views across the collection.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-dog"/></svg></span></div><h4>Dog Friendly</h4><p>All five homes welcome up to 2 dogs (pet fee applies).</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-hottub"/></svg></span></div><h4>Hot Tubs Everywhere</h4><p>Every home has a hot tub, and most add a seasonal plunge pool or pool.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-users"/></svg></span></div><h4>Room for Groups</h4><p>Seneca View Estate sleeps up to 16 across the Villa and Bungalow.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-home"/></svg></span></div><h4>Family Run</h4><p>Owners who designed the homes and handle the details themselves.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-star"/></svg></span></div><h4>4.96★ Rated</h4><p>Average across 404 Airbnb and Vrbo guest reviews.</p></div>
+          <div class="why-card"><div class="icon-wrap"><span class="ses-icon ses-icon-md"><svg><use href="#icon-tag"/></svg></span></div><h4>Book Direct &amp; Save</h4><p>Skip the third-party service fees by booking at vrflx.com.</p></div>
+        </div>
+      </section>
+
+      <!-- AMENITIES -->
+      <section id="amenities">
+        <p class="section-label">Amenities</p>
+        <h2 class="section-title">What to Expect</h2>
+        <p>Each home is a little different, but across the collection you'll find:</p>
+        <div class="amenity-grid">
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-water"/></svg></span>Lake views</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-hottub"/></svg></span>Hot tubs</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-sun"/></svg></span>Plunge pools &amp; pools (seasonal)</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-fire"/></svg></span>Fireplaces &amp; fire pits</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-dog"/></svg></span>Up to 2 dogs welcome</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-kitchen"/></svg></span>Full kitchens</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-wifi"/></svg></span>Wi-Fi</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-deck"/></svg></span>Porches &amp; outdoor space</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-flag"/></svg></span>Putting green (Lake Access)</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-tv"/></svg></span>Arcade room (Lake Access)</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-key"/></svg></span>Keypad / smart-lock entry</div>
+          <div class="amenity-item"><span class="ses-icon"><svg><use href="#icon-walk"/></svg></span>Walkable wineries (Seneca View)</div>
+        </div>
+      </section>
+
+      <!-- STORY -->
+      <div class="story-section">
+        <p class="story-label"><span class="ses-icon" style="width:24px;height:24px;background:rgba(238,175,112,0.2);"><svg style="width:13px;height:13px;"><use href="#icon-pen" style="stroke:var(--amber)"/></svg></span>The Golden Corridor</p>
+        <h3 class="story-title">Leave the Car Parked</h3>
+        <div class="story-body">
+          <p>Most stays on the Seneca Lake Wine Trail mean someone has to drive. Seneca View is the rare exception. Step off the lawn and you're at Two Goats Brewing, follow the path a few flat minutes and you're pouring at Atwater, and Chateau LaFayette Reneau is a short stroll past that.</p>
+          <p>Then you head back up the hill to a hot tub, a fire pit, and one of the best sunset views on the lake. Lake views, privacy, and real walkability to wineries and a brewery: that's the combination that makes these homes stand out.</p>
+        </div>
+        <p class="story-attribution"><span class="ses-icon" style="width:22px;height:22px;background:rgba(238,175,112,0.15);"><svg style="width:12px;height:12px;"><use href="#icon-signature" style="stroke:var(--amber)"/></svg></span>— South East Seneca</p>
+      </div>
+
+      <!-- TIPS -->
+      <section id="tips">
+        <p class="section-label">Plan Your Stay</p>
+        <h2 class="section-title">Tips for Guests</h2>
+        <ul class="tips-list">
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-tag"/></svg></span>Book directly at vrflx.com. Airbnb and Vrbo add service fees, and some of those fees may not be refundable even if you cancel in the property's window.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-users"/></svg></span>Bringing a crowd? Seneca View Estate combines the Villa and the Bungalow for up to 16 guests.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-dog"/></svg></span>Every home welcomes up to 2 dogs. A pet fee applies, so mention your pups when you book.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-walk"/></svg></span>From Seneca View, the lawn route to Two Goats means you never have to walk along Route 414.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-water"/></svg></span>Staying at Seneca Lake Access? Pack beach gear. The Smith Memorial Park swimming beach is a short walk from the driveway.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-mail"/></svg></span>Not sure which home fits? Email the owners at info@vrflx.com and they'll help you compare.</li>
+          <li><span class="ses-icon ses-icon-sm"><svg><use href="#icon-star"/></svg></span>Join VRFLX Guest Perks on their site for direct-booking offers and calendar updates.</li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-card">
+        <div class="sidebar-card-header"><span class="ses-icon" style="width:22px;height:22px;"><svg style="width:12px;height:12px;"><use href="#icon-clipboard"/></svg></span>Book a Stay</div>
+        <div class="sidebar-card-body">
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-pin"/></svg></span><div><span class="label">Where</span>Burdett &amp; Hector, NY<br/>East side of Seneca Lake</div></div>
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-globe"/></svg></span><div><span class="label">Website</span><a href="https://www.vrflx.com/" target="_blank" rel="noopener">vrflx.com</a></div></div>
+          <div class="info-row"><span class="ses-icon ses-icon-sm"><svg><use href="#icon-mail"/></svg></span><div><span class="label">Email</span><a href="mailto:info@vrflx.com">info@vrflx.com</a></div></div>
+          <hr class="divider"/>
+          <span class="hours-sub-head">The Five Homes</span>
+          <table class="hours-table">
+            <tr><td>Seneca View Villa</td><td>Sleeps 7–12</td></tr>
+            <tr><td>Seneca View Bungalow</td><td>Sleeps 3–4</td></tr>
+            <tr><td>Seneca View Estate</td><td>Sleeps 10–16</td></tr>
+            <tr><td>Seneca Lake Access</td><td>Sleeps 8–12</td></tr>
+            <tr><td>Canandaigua View</td><td>Sleeps 3–6</td></tr>
+          </table>
+          <span class="hours-sub-head">Good to Know</span>
+          <table class="hours-table">
+            <tr><td>Dogs</td><td>Up to 2 · fee</td></tr>
+            <tr><td>Entry</td><td>Self check-in</td></tr>
+            <tr><td>Rating</td><td>4.96★ · 404 reviews</td></tr>
+          </table>
+          <div class="book-block">
+            <a href="https://www.vrflx.com/book" target="_blank" rel="noopener" class="btn-direct">
+              <span class="ses-icon" style="width:20px;height:20px;background:rgba(50,61,65,0.15);"><svg style="width:11px;height:11px;"><use href="#icon-key"/></svg></span>
+              Book Direct
+            </a>
+            <a href="https://www.vrflx.com/availability" target="_blank" rel="noopener" class="btn-call">
+              Check Availability
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://www.instagram.com/visit_vrflx/" target="_blank" rel="noopener"><span class="ses-icon" style="width:20px;height:20px;"><svg style="width:11px;height:11px;"><use href="#icon-instagram"/></svg></span>Instagram</a>
+            <a href="https://www.vrflx.com/blog" target="_blank" rel="noopener"><span class="ses-icon" style="width:20px;height:20px;"><svg style="width:11px;height:11px;"><use href="#icon-compass"/></svg></span>FLX Guide</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-header"><span class="ses-icon" style="width:22px;height:22px;"><svg style="width:12px;height:12px;"><use href="#icon-map"/></svg></span>The Area</div>
+        <div class="map-wrap"><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d47000!2d-76.87!3d42.44!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sBurdett%2C+New+York!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="VRFLX area map"></iframe></div>
+        <div class="map-note"><span class="ses-icon" style="width:20px;height:20px;"><svg style="width:11px;height:11px;"><use href="#icon-compass"/></svg></span>Burdett &amp; Hector, NY · east side of Seneca Lake</div>
+      </div>
+
+      <div class="sidebar-card">
+        <div class="sidebar-card-header"><span class="ses-icon" style="width:22px;height:22px;"><svg style="width:12px;height:12px;"><use href="#icon-compass"/></svg></span>Nearby Highlights</div>
+        <div class="sidebar-card-body">
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-brewery"/></svg></span><div><strong>Two Goats Brewing</strong><span>About 150–250 feet from the Seneca View homes</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-grapes"/></svg></span><div><strong>Atwater Vineyards</strong><span>An easy, flat walk along the path from Two Goats</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-winery"/></svg></span><div><strong>Chateau LaFayette Reneau</strong><span>About 0.3 miles on foot from Seneca View</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-water"/></svg></span><div><strong>Smith Memorial Park</strong><span>Seneca Lake swimming beach, a short walk from Seneca Lake Access</span></div></div>
+          <div class="nearby-item"><span class="ses-icon ses-icon-md"><svg><use href="#icon-hike"/></svg></span><div><strong>Watkins Glen State Park</strong><span>The famous gorge trail, minutes south</span></div></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- KEEP EXPLORING -->
+  <div class="keep-exploring">
+    <div class="keep-exploring-inner">
+      <p class="section-label">While You're Here</p>
+      <h2 class="section-title">Explore South East Seneca</h2>
+      <p style="color:#3a4f54;font-size:0.95rem;margin:0.5rem 0 0;">Everything you need for an exceptional Finger Lakes stay, minutes from VRFLX.</p>
+      <div class="keep-exploring-grid">
+        <a href="https://southeastseneca.github.io/Stonecat-cafe/" target="_top" class="ke-card"><div class="ke-card-body"><div class="ke-label">Restaurant · Hector, NY</div><div class="ke-title">Stonecat Cafe</div><p class="ke-desc">Farm-to-table organic cuisine since 1999, with pub nights, live music, and sunset views over Seneca Lake.</p><div class="ke-arrow">Explore →</div></div></a>
+        <a href="https://southeastseneca.github.io/Lucky-Hare-Listing/" target="_top" class="ke-card"><div class="ke-card-body"><div class="ke-label">Brewery · Hector, NY</div><div class="ke-title">Lucky Hare Brewing</div><p class="ke-desc">Craft beer taproom with lake views, Babe's Burgers on-site, and weekly live music all summer long.</p><div class="ke-arrow">Explore →</div></div></a>
+        <a href="https://southeastseneca.github.io/Red-Newt-Cellars/" target="_top" class="ke-card"><div class="ke-card-body"><div class="ke-label">Winery · Hector, NY</div><div class="ke-title">Red Newt Cellars</div><p class="ke-desc">Preeminent Finger Lakes Riesling since 1998, with a farm-to-table bistro and single-vineyard lineup.</p><div class="ke-arrow">Explore →</div></div></a>
+        <a href="https://southeastseneca.com" target="_top" class="ke-card ke-card-dark"><div class="ke-card-body" style="padding-top:1.75rem;"><span class="ke-icon">🗺️</span><div class="ke-label">Full Directory</div><div class="ke-title">South East Seneca</div><p class="ke-desc">Wineries, breweries, distilleries, restaurants, and experiences across the east shore of Seneca Lake.</p><div class="ke-arrow">Visit southeastseneca.com →</div></div></a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="page-footer">
+    <p><strong>VRFLX Vacation Rentals</strong> &nbsp;·&nbsp; Family-run Finger Lakes vacation homes on Seneca Lake &nbsp;·&nbsp; <a href="https://www.vrflx.com/">vrflx.com</a> &nbsp;·&nbsp; Part of <a href="https://southeastseneca.com">South East Seneca</a></p>
+    <p style="margin-top:0.4rem;">© 2026 South East Seneca Lake Tourism. All rights reserved.</p>
+  </footer>
+  <script>function sendHeight(){var h=document.documentElement.scrollHeight||document.body.scrollHeight;window.parent.postMessage({iframeHeight:h},"*");}window.addEventListener("load",sendHeight);window.addEventListener("resize",sendHeight);setTimeout(sendHeight,500);setTimeout(sendHeight,1500);setTimeout(sendHeight,3000);</script>
+</body>
+</html>
